@@ -1,0 +1,24 @@
+/**
+ * Theme Name: DARQ
+ * Description: Tema filho do Blocksy para a Reserva Técnica do Departamento de Arqueologia da UNIR
+ * Author: mateuswetah
+ * Template: blocksy
+ * Text Domain: darq
+ */
+
+ /* Tags levemente mais arredondadas */
+.entry-meta [data-type=pill] a {
+    border-radius: 8px;
+}
+
+ /* Conteúdo textual da lsita de exposições com cor de fundo */
+[data-prefix="exposicoes_archive"] [data-archive="default"] .card-content .entry-title {
+    background: var(--theme-palette-color-12);
+    align-self: flex-start;
+    padding: 6px 1rem;
+}
+[data-prefix="exposicoes_archive"] [data-archive="default"] .card-content .entry-meta[data-id="meta_1"] {
+    background: var(--theme-palette-color-13);
+    align-self: flex-start;
+    padding: 4px 1rem;
+}

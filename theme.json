@@ -53,7 +53,7 @@
 				},
 				{
 					"fluid": {
-						"min": "16px",
+						"min": "14px",
 						"max": "18px"
 					},
 					"size": "18px",
@@ -61,7 +61,7 @@
 				},
 				{
 					"fluid": {
-						"min": "20px",
+						"min": "18px",
 						"max": "24px"
 					},
 					"size": "24px",

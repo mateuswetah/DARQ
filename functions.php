@@ -18,3 +18,4 @@ add_action( 'wp_enqueue_scripts', function () {
 require get_stylesheet_directory() . '/inc/block-patterns.php';
 require get_stylesheet_directory() . '/inc/post-types.php';
 require get_stylesheet_directory() . '/inc/elements.php';
+require get_stylesheet_directory() . '/inc/3d-viewer-integration.php';

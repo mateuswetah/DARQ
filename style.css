@@ -4,6 +4,7 @@
  * Author: mateuswetah
  * Template: blocksy
  * Text Domain: darq
+ * Version: 1.0.5
  */
 
  /* Tags levemente mais arredondadas */
@@ -50,7 +51,8 @@
     font-weight: bold;
     font-size: 1rem;
 }
-.tainacan-modal .filter-item-forms .collapse-trigger, .theme-items-list .filter-item-forms .collapse-trigger {
+.tainacan-modal .filter-item-forms .collapse-trigger,
+.theme-items-list .filter-item-forms .collapse-trigger {
     margin-left: 0;
     border-bottom: 1px solid var(--theme-palette-color-9);
 }
@@ -154,11 +156,39 @@
     --theme-palette-color-1: var(--theme-palette-color-10);
     --theme-palette-color-2: var(--theme-palette-color-9);
 }
+.darq-header-elements + .hero-section .entry-header {
+    padding-right: 4rem !important;
+}
 @media screen and (max-width: 767px) {
+    body:not(.wp-singular) .darq-header-elements {
+        display: none;
+        visibility: hidden;
+    }
     .darq-header-elements {
         --content-vertical-spacing: 60px;
+        flex-direction: row;
+        max-width: 100%;
+        width: 100%;
+        margin-left: 0.25rem;
+        margin-right: 0.25rem;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .darq-header-elements .darq-header-button {
+        border-width: 0px;
+        margin: 0px;
+        position: initial;
+    }
+    .darq-social-icons.is-list-open {
+        top: 100%;
+        left: unset;
+        right: 0.25rem;
+    }
+    .darq-header-elements + .hero-section .entry-header {
+        padding-right: 0rem !important;
     }
 }
+
 
 /* Ícones de Redes sociais do botão de compartilhar */
 .darq-social-icons {
@@ -216,6 +246,9 @@
 .tainacan-item-section--metadata-sections {
     --theme-form-field-border-initial-color: var(--theme-palette-color-11);
 }
+.tainacan-item-section--metadata-sections h2 {
+    color: var(--theme-palette-color-3)
+}
 
 /* Linha acima da área de navegação */
 .post-navigation {
@@ -236,4 +269,98 @@
     font-family: Geologica, Sans-Serif;
     font-size: 1.25rem !important;
     text-transform: none !important;
+}
+
+/* WPForm com rótulos ao lado */
+.wpforms-container {
+	margin-top: 0px !important;
+	--wpforms-button-size-padding-h: 62px !important;
+}
+.wpforms-container-full button[type="submit"] {
+    font-weight: 700 !important;
+    box-shadow: 4px 4px 0px var(--theme-palette-color-11);
+}
+@media screen and (min-width: 980px) {
+    .wpforms-inline-labels .wpforms-field-container .wpforms-field {
+        display: grid;
+        grid-template-columns: 225px auto;
+        gap: 0.5rem 1.5rem;
+    }
+    .wpforms-inline-labels .wpforms-field-container .wpforms-field label {
+        text-align: right;
+    }
+    .wpforms-submit-container {
+        text-align: right;
+    }
+}
+
+/* Tag no card de notícias da home */
+.is-style-tag a {
+    color: var(--theme-palette-color-12);
+    background-color: var(--theme-palette-color-13);
+    min-height: 25px;
+    padding: 0 8px;
+    border-radius: 3px;
+}
+.is-style-tag a:hover {
+    color: var(--theme-palette-color-1);
+    background-color: var(--theme-palette-color-2);
+}
+
+/* Sombra diferente nos botões */
+.wp-block-button.is-style-solid-shadow .wp-block-button__link {
+    box-shadow: 4px 4px 0px var(--theme-palette-color-11);
+}
+
+/* Align center on mobile */
+@media screen and (max-width: 767px) {
+    .is-align-center-mobile {
+        text-align: center !important;
+    }
+    .is-content-justification-center {
+        justify-content: center !important;
+    }
+}
+
+/* Fonte de títulos nos cartões */
+.ct-dynamic-data {
+    font-family: Geologica, Sans-Serif;
+    text-transform: none;
+}
+
+/* Força duas colunas mesmo em telas pepquenas no layout frid dos blocos de items */
+@media only screen and (max-width: 498px) {
+    .wp-block-tainacan-dynamic-items-list ul.items-list.items-layout-grid:not(.max-columns-count-1):not(.max-columns-count-2):not(.max-columns-count-3):not(.max-columns-count-4):not(.max-columns-count-5):not(.max-columns-count-6):not(.max-columns-count-7),
+    .wp-block-tainacan-dynamic-items-list ul.items-list.items-layout-grid.max-columns-count-7,
+    .wp-block-tainacan-dynamic-items-list ul.items-list.items-layout-grid.max-columns-count-6,
+    .wp-block-tainacan-dynamic-items-list ul.items-list.items-layout-grid.max-columns-count-5,
+    .wp-block-tainacan-dynamic-items-list ul.items-list.items-layout-grid.max-columns-count-4,
+    .wp-block-tainacan-dynamic-items-list ul.items-list.items-layout-grid.max-columns-count-3,
+    .wp-block-tainacan-dynamic-items-list ul.items-list.items-layout-grid.max-columns-count-2,
+    .wp-block-tainacan-dynamic-items-list ul.items-list.items-layout-grid.max-columns-count-1,
+    .wp-block-tainacan-dynamic-items-list ul.items-list-edit.items-layout-grid:not(.max-columns-count-1):not(.max-columns-count-2):not(.max-columns-count-3):not(.max-columns-count-4):not(.max-columns-count-5):not(.max-columns-count-6):not(.max-columns-count-7),
+    .wp-block-tainacan-dynamic-items-list ul.items-list-edit.items-layout-grid.max-columns-count-7,
+    .wp-block-tainacan-dynamic-items-list ul.items-list-edit.items-layout-grid.max-columns-count-6,
+    .wp-block-tainacan-dynamic-items-list ul.items-list-edit.items-layout-grid.max-columns-count-5,
+    .wp-block-tainacan-dynamic-items-list ul.items-list-edit.items-layout-grid.max-columns-count-4,
+    .wp-block-tainacan-dynamic-items-list ul.items-list-edit.items-layout-grid.max-columns-count-3,
+    .wp-block-tainacan-dynamic-items-list ul.items-list-edit.items-layout-grid.max-columns-count-2,
+    .wp-block-tainacan-dynamic-items-list ul.items-list-edit.items-layout-grid.max-columns-count-1,
+    .wp-block-tainacan-dynamic-items-list-inspector ul.items-list.items-layout-grid:not(.max-columns-count-1):not(.max-columns-count-2):not(.max-columns-count-3):not(.max-columns-count-4):not(.max-columns-count-5):not(.max-columns-count-6):not(.max-columns-count-7),
+    .wp-block-tainacan-dynamic-items-list-inspector ul.items-list.items-layout-grid.max-columns-count-7, .wp-block-tainacan-dynamic-items-list-inspector ul.items-list.items-layout-grid.max-columns-count-6,
+    .wp-block-tainacan-dynamic-items-list-inspector ul.items-list.items-layout-grid.max-columns-count-5,
+    .wp-block-tainacan-dynamic-items-list-inspector ul.items-list.items-layout-grid.max-columns-count-4,
+    .wp-block-tainacan-dynamic-items-list-inspector ul.items-list.items-layout-grid.max-columns-count-3,
+    .wp-block-tainacan-dynamic-items-list-inspector ul.items-list.items-layout-grid.max-columns-count-2,
+    .wp-block-tainacan-dynamic-items-list-inspector ul.items-list.items-layout-grid.max-columns-count-1,
+    .wp-block-tainacan-dynamic-items-list-inspector ul.items-list-edit.items-layout-grid:not(.max-columns-count-1):not(.max-columns-count-2):not(.max-columns-count-3):not(.max-columns-count-4):not(.max-columns-count-5):not(.max-columns-count-6):not(.max-columns-count-7),
+    .wp-block-tainacan-dynamic-items-list-inspector ul.items-list-edit.items-layout-grid.max-columns-count-7,
+    .wp-block-tainacan-dynamic-items-list-inspector ul.items-list-edit.items-layout-grid.max-columns-count-6,
+    .wp-block-tainacan-dynamic-items-list-inspector ul.items-list-edit.items-layout-grid.max-columns-count-5,
+    .wp-block-tainacan-dynamic-items-list-inspector ul.items-list-edit.items-layout-grid.max-columns-count-4,
+    .wp-block-tainacan-dynamic-items-list-inspector ul.items-list-edit.items-layout-grid.max-columns-count-3,
+    .wp-block-tainacan-dynamic-items-list-inspector ul.items-list-edit.items-layout-grid.max-columns-count-2,
+    .wp-block-tainacan-dynamic-items-list-inspector ul.items-list-edit.items-layout-grid.max-columns-count-1 {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
 }
